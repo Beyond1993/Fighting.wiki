@@ -5,4 +5,4 @@ https://blog.csdn.net/pwl999/article/details/78817899
 Xinxin 名词解释
 
 
-volatile 共享内存，强读写一致，无cpu cache
+volatile 共享内存，强读写一致，无cpu cache，多线程
